@@ -1,0 +1,10 @@
+
+{
+  "name": "Gramin Seva - Smart Rural Assistant",
+  "description": "A comprehensive digital assistant for rural communities, providing healthcare advice, agricultural support, government scheme guidance, and emergency services with multi-language and voice support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
